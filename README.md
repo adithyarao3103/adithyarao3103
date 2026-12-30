@@ -15,6 +15,8 @@ You can click the Preview link to take a look at your changes.
   <img src="header-light.svg" width="100%" alt="Adithya A Rao, physicist. PhD in theoretical physics at IISER Pune, from 2025. Interest: theoretical HEP. Website: adithyarao3103.github.io">
 </picture>
 
+<sup>[Good programmers steal stuff](https://github.com/Andrew6rant)</sup>
+
 <p align="center">
   <a href="https://adithyarao3103.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="link-website-dark.svg"><source media="(prefers-color-scheme: light)" srcset="link-website-light.svg"><img src="link-website-light.svg" alt="Website"></picture></a>
   <a href="https://arxiv.org/a/rao_a_2.html"><picture><source media="(prefers-color-scheme: dark)" srcset="link-arxiv-dark.svg"><source media="(prefers-color-scheme: light)" srcset="link-arxiv-light.svg"><img src="link-arxiv-light.svg" alt="arXiv"></picture></a>
@@ -22,8 +24,6 @@ You can click the Preview link to take a look at your changes.
   <a href="https://adithyarao3103.github.io/files/Adithya_A_Rao_CV.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="link-cv-dark.svg"><source media="(prefers-color-scheme: light)" srcset="link-cv-light.svg"><img src="link-cv-light.svg" alt="CV"></picture></a>
   <a href="https://www.linkedin.com/in/adithya-a-rao-3103"><picture><source media="(prefers-color-scheme: dark)" srcset="link-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="link-linkedin-light.svg"><img src="link-linkedin-light.svg" alt="LinkedIn"></picture></a>
 </p>
-
-<sup>[Good programmers steal stuff](https://github.com/Andrew6rant)</sup>
 
 ---
 

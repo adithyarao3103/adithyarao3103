@@ -9,7 +9,20 @@ You can click the Preview link to take a look at your changes.
 - I’m currently learning **Julia, ROOT, Deep Learning, and Quantum Computing**
 - Take a look at my profile at https://adithyarao3103.github.io/ -->
 
-![alt text](image.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="header-light.svg">
+  <img src="header-light.svg" width="100%" alt="Adithya A Rao, physicist. PhD in theoretical physics at IISER Pune, from 2025. Interest: theoretical HEP. Website: adithyarao3103.github.io">
+</picture>
+
+<p align="center">
+  <a href="https://adithyarao3103.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="link-website-dark.svg"><source media="(prefers-color-scheme: light)" srcset="link-website-light.svg"><img src="link-website-light.svg" alt="Website"></picture></a>
+  <a href="https://arxiv.org/a/rao_a_2.html"><picture><source media="(prefers-color-scheme: dark)" srcset="link-arxiv-dark.svg"><source media="(prefers-color-scheme: light)" srcset="link-arxiv-light.svg"><img src="link-arxiv-light.svg" alt="arXiv"></picture></a>
+  <a href="https://inspirehep.net/authors/2777228"><picture><source media="(prefers-color-scheme: dark)" srcset="link-inspire-dark.svg"><source media="(prefers-color-scheme: light)" srcset="link-inspire-light.svg"><img src="link-inspire-light.svg" alt="INSPIRE"></picture></a>
+  <a href="https://adithyarao3103.github.io/files/Adithya_A_Rao_CV.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="link-cv-dark.svg"><source media="(prefers-color-scheme: light)" srcset="link-cv-light.svg"><img src="link-cv-light.svg" alt="CV"></picture></a>
+  <a href="https://www.linkedin.com/in/adithya-a-rao-3103"><picture><source media="(prefers-color-scheme: dark)" srcset="link-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="link-linkedin-light.svg"><img src="link-linkedin-light.svg" alt="LinkedIn"></picture></a>
+</p>
+
 <sup>[Good programmers steal stuff](https://github.com/Andrew6rant)</sup>
 
 ---
@@ -18,7 +31,9 @@ A theoretical physicist, who is also trying to teach computers to solve physics 
 
 If you think being a theoretical physicist is cool, this xkcd is for you 
 
-[![comic](https://imgs.xkcd.com/comics/math_work.png)](https://imgs.xkcd.com/comics/math_work.png)
+<a href="https://xkcd.com/2207/"><picture><source media="(prefers-color-scheme: dark)" srcset="comic-dark.png"><source media="(prefers-color-scheme: light)" srcset="https://imgs.xkcd.com/comics/math_work.png"><img width="612" src="https://imgs.xkcd.com/comics/math_work.png" alt="xkcd 2207, Math Work: an onlooker admires a physicist exploring universes in a symphony of numbers, while the physicist looks for a way to avoid doing all that work"></picture></a>
+
+<sup>[Math Work](https://xkcd.com/2207/) by Randall Munroe, xkcd ([CC BY-NC 2.5](https://creativecommons.org/licenses/by-nc/2.5/)), recoloured in dark mode</sup>
 
 If you don't think being a theoretical physicist is cool, then I offer my sincere condolences.
 

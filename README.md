@@ -27,7 +27,7 @@ You can click the Preview link to take a look at your changes.
 
 ---
 
-A theoretical physicist, who is also trying to teach computers to solve physics problems, mostly so I don't have to anymore. Progress is slow, but I'm optimistic. <br>
+A theoretical physicist who studies quantum gravity by staying as far away from gravity as possible: I work on the boundary, where there isn't any, and hope the bulk takes the hint. Progress looks slow, but the theory is scale invariant, so who's to say. <br>
 
 If you think being a theoretical physicist is cool, this xkcd is for you 
 
